@@ -357,12 +357,12 @@ export default {
     ],
     playingFormatOptions: [
       "スタンダード",
-      "ヒストリック",
       "パイオニア",
       "モダン",
       "レガシー",
       "リミテッド",
       "統率者",
+      "ミドルスクール",
       "その他",
     ],
     stageConfig: {
